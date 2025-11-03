@@ -1,0 +1,13 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Node.js build outputs
+node_modules/
+dist/
+.next/
+.out/
+
+# Environment files
+.env
+.env.*
